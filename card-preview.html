@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PantryItemCard Preview</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        .card {
+            border-radius: 0.5rem;
+            border: 1px solid #e5e7eb;
+            background-color: white;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+        }
+        .card:hover {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 p-8">
+    <h1 class="text-2xl font-bold mb-6">PantryItemCard Examples</h1>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Example 1: Fresh Milk -->
+        <div class="card p-4 hover:shadow-md transition-shadow duration-200">
+            <!-- Header with menu -->
+            <div class="flex items-start justify-between mb-3">
+                <div class="flex items-center space-x-2 flex-1 min-w-0">
+                    <div class="p-1.5 rounded-lg bg-blue-100 text-blue-800">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                        </svg>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="font-medium text-gray-900 truncate">Organic Whole Milk</h3>
+                        <p class="text-sm text-gray-500 capitalize">dairy</p>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <button class="p-1 hover:bg-gray-100 rounded-full transition-colors">
+                        <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5v.01M12 12v.01M12 19v.01M12 6a1 1 0 110-2 1 1 0 010 2zm0 7a1 1 0 110-2 1 1 0 010 2zm0 7a1 1 0 110-2 1 1 0 010 2z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Quantity and Location -->
+            <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center space-x-4">
+                    <span class="text-sm text-gray-600">
+                        <strong>2</strong> bottles
+                    </span>
+                    <span class="text-xs text-gray-500 capitalize">
+                        fridge
+                    </span>
+                </div>
+                <span class="text-xs text-gray-500 truncate max-w-[100px]">
+                    Horizon Organic
+                </span>
+            </div>
+
+            <!-- Expiry Date -->
+            <div class="mb-3">
+                <div class="flex items-center space-x-2">
+                    <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                    </svg>
+                    <div>
+                        <div class="text-sm text-gray-600">
+                            Dec 15, 2024
+                        </div>
+                        <span class="text-xs text-green-600">Fresh (5 days left)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Price -->
+            <div class="flex items-center space-x-2 mb-4">
+                <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+                </svg>
+                <span class="text-sm text-gray-600">
+                    $4.99
+                </span>
+                <span class="text-xs text-gray-500">
+                    ($2.50 per bottle)
+                </span>
+            </div>
+
+            <!-- Use Item Section -->
+            <div class="border-t border-gray-100 pt-3">
+                <div class="flex items-center space-x-2">
+                    <button class="p-1 hover:bg-gray-100 rounded-full transition-colors">
+                        <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4"></path>
+                        </svg>
+                    </button>
+                    
+                    <input type="number" min="1" max="2" value="1" class="w-16 text-center text-sm border border-gray-300 rounded px-2 py-1">
+                    
+                    <button class="p-1 hover:bg-gray-100 rounded-full transition-colors">
+                        <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                        </svg>
+                    </button>
+                    
+                    <button class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors bg-blue-600 text-white hover:bg-blue-700 text-xs px-3 py-1 ml-auto">
+                        Use
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Example 2: Expiring Soon - Bananas -->
+        <div class="card p-4 hover:shadow-md transition-shadow duration-200">
+            <!-- Header with menu -->
+            <div class="flex items-start justify-between mb-3">
+                <div class="flex items-center space-x-2 flex-1 min-w-0">
+                    <div class="p-1.5 rounded-lg bg-green-100 text-green-800">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                        </svg>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="font-medium text-gray-900 truncate">Bananas</h3>
+                        <p class="text-sm text-gray-500 capitalize">produce</p>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <button class="p-1 hover:bg-gray-100 rounded-full transition-colors">
+                        <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5v.01M12 12v.01M12 19v.01M12 6a1 1 0 110-2 1 1 0 010 2zm0 7a1 1 0 110-2 1 1 0 010 2zm0 7a1 1 0 110-2 1 1 0 010 2z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Quantity and Location -->
+            <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center space-x-4">
+                    <span class="text-sm text-gray-600">
+                        <strong>6</strong> pieces
+                    </span>
+                    <span class="text-xs text-gray-500 capitalize">
+                        pantry
+                    </span>
+                </div>
+            </div>
+
+            <!-- Expiry Date -->
+            <div class="mb-3">
+                <div class="flex items-center space-x-2">
+                    <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                    </svg>
+                    <div>
+                        <div class="text-sm text-gray-600">
+                            Dec 12, 2024
+                        </div>
+                        <span class="text-xs text-orange-600 font-medium">Expires in 2 days</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Price -->
+            <div class="flex items-center space-x-2 mb-4">
+                <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+                </svg>
+                <span class="text-sm text-gray-600">
+                    $2.49
+                </span>
+                <span class="text-xs text-gray-500">
+                    ($0.42 per piece)
+                </span>
+            </div>
+
+            <!-- Use Item Section -->
+            <div class="border-t border-gray-100 pt-3">
+                <div class="flex items-center space-x-2">
+                    <button class="p-1 hover:bg-gray-100 rounded-full transition-colors">
+                        <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4"></path>
+                        </svg>
+                    </button>
+                    
+                    <input type="number" min="1" max="6" value="2" class="w-16 text-center text-sm border border-gray-300 rounded px-2 py-1">
+                    
+                    <button class="p-1 hover:bg-gray-100 rounded-full transition-colors">
+                        <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                        </svg>
+                    </button>
+                    
+                    <button class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors bg-blue-600 text-white hover:bg-blue-700 text-xs px-3 py-1 ml-auto">
+                        Use
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Example 3: Expired Item - Yogurt -->
+        <div class="card p-4 hover:shadow-md transition-shadow duration-200">
+            <!-- Header with menu -->
+            <div class="flex items-start justify-between mb-3">
+                <div class="flex items-center space-x-2 flex-1 min-w-0">
+                    <div class="p-1.5 rounded-lg bg-blue-100 text-blue-800">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                        </svg>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="font-medium text-gray-900 truncate">Greek Yogurt</h3>
+                        <p class="text-sm text-gray-500 capitalize">dairy</p>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <button class="p-1 hover:bg-gray-100 rounded-full transition-colors">
+                        <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5v.01M12 12v.01M12 19v.01M12 6a1 1 0 110-2 1 1 0 010 2zm0 7a1 1 0 110-2 1 1 0 010 2zm0 7a1 1 0 110-2 1 1 0 010 2z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Quantity and Location -->
+            <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center space-x-4">
+                    <span class="text-sm text-gray-600">
+                        <strong>1</strong> container
+                    </span>
+                    <span class="text-xs text-gray-500 capitalize">
+                        fridge
+                    </span>
+                </div>
+                <span class="text-xs text-gray-500 truncate max-w-[100px]">
+                    Chobani
+                </span>
+            </div>
+
+            <!-- Expiry Date -->
+            <div class="mb-3">
+                <div class="flex items-center space-x-2">
+                    <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                    </svg>
+                    <div>
+                        <div class="text-sm text-gray-600">
+                            Dec 10, 2024
+                        </div>
+                        <span class="text-xs text-red-600 font-medium">Expired 3 days ago</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Price -->
+            <div class="flex items-center space-x-2 mb-4">
+                <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+                </svg>
+                <span class="text-sm text-gray-600">
+                    $3.99
+                </span>
+                <span class="text-xs text-gray-500">
+                    ($3.99 per container)
+                </span>
+            </div>
+
+            <!-- Use Item Section -->
+            <div class="border-t border-gray-100 pt-3">
+                <div class="flex items-center space-x-2">
+                    <button class="p-1 hover:bg-gray-100 rounded-full transition-colors" disabled>
+                        <svg class="w-4 h-4 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4"></path>
+                        </svg>
+                    </button>
+                    
+                    <input type="number" min="1" max="1" value="1" class="w-16 text-center text-sm border border-gray-300 rounded px-2 py-1" disabled>
+                    
+                    <button class="p-1 hover:bg-gray-100 rounded-full transition-colors" disabled>
+                        <svg class="w-4 h-4 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                        </svg>
+                    </button>
+                    
+                    <button class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors bg-red-600 text-white hover:bg-red-700 text-xs px-3 py-1 ml-auto">
+                        Discard
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="mt-8 p-4 bg-blue-50 rounded-lg">
+        <h3 class="font-medium text-blue-900 mb-2">Card Features:</h3>
+        <ul class="text-sm text-blue-800 space-y-1">
+            <li>• <strong>Color-coded categories</strong> with icons (dairy=blue, produce=green)</li>
+            <li>• <strong>Expiry status indicators</strong> (green=fresh, orange=expiring soon, red=expired)</li>
+            <li>• <strong>Quantity controls</strong> with +/- buttons and number input</li>
+            <li>• <strong>Price tracking</strong> with per-unit cost breakdown</li>
+            <li>• <strong>Action menu</strong> (three dots) for edit/delete options</li>
+            <li>• <strong>Storage location</strong> indicator (pantry/fridge/freezer)</li>
+            <li>• <strong>Brand information</strong> when available</li>
+        </ul>
+    </div>
+
+</body>
+</html>
